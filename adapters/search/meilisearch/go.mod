@@ -3,7 +3,7 @@ module github.com/zenta-dev/zever/adapters/search/meilisearch
 go 1.27.3
 
 require (
-	github.com/andybalholm/brotli v1.1.1 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
 	github.com/zenta-dev/zever/core/db v0.8.0 // indirect
 	github.com/zenta-dev/zever/shared/endpoint v0.8.0 // indirect
