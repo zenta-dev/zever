@@ -35,7 +35,7 @@
     "starlight-theme-black": "^0.7.1"
   },
   "devDependencies": {
-    "js-yaml": "^4.3.2"
+    "js-yaml": "^4.4.1"
   },
   "overrides": {
     "fflate": "^0.7.5"
